@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dra. Marina | Nutrologia Integrativa</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <style>
+    html {
+      scroll-behavior: smooth;
+    }
+  </style>
+</head>
+<body class="bg-[#F5F0EA] text-[#2A5950] font-sans">
+  <!-- Header -->
+  <header class="fixed top-0 left-0 w-full z-50 backdrop-blur-md bg-[#F5F0EA]/80 shadow-md">
+    <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+      <h1 class="text-xl font-bold">Dra. Marina</h1>
+      <nav class="space-x-4 hidden md:flex">
+        <a href="#inicio" class="hover:underline">Início</a>
+        <a href="#sobre" class="hover:underline">Sobre</a>
+        <a href="#tratamentos" class="hover:underline">Tratamentos</a>
+        <a href="#contato" class="hover:underline">Contato</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="pt-24">
+    <!-- Hero -->
+    <section id="inicio" class="text-center px-4 py-20">
+      <h2 class="text-4xl md:text-5xl font-serif font-bold mb-6">Transforme sua saúde de forma integrada</h2>
+      <p class="max-w-2xl mx-auto text-lg">Especialista em nutrologia e medicina integrativa, com foco em acompanhamento personalizado, evidência científica e resultados sustentáveis.</p>
+      <a href="#contato" class="mt-8 inline-block bg-[#2A5950] text-white px-6 py-3 rounded-full shadow hover:bg-[#21483f] transition">Agendar Consulta</a>
+    </section>
+
+    <!-- Sobre -->
+    <section id="sobre" class="max-w-5xl mx-auto px-4 py-16">
+      <div class="grid md:grid-cols-2 gap-10 items-center">
+        <img src="https://via.placeholder.com/600x400" alt="Foto Dra Marina" class="rounded-lg shadow" />
+        <div>
+          <h3 class="text-3xl font-serif font-semibold mb-4">Medicina com foco em nutrologia</h3>
+          <p class="mb-4">Sou a Dra. Marina, médica com especialização em nutrologia pela ABRAN. Minha missão é cuidar da sua saúde de forma integrativa, com foco em prevenção, bem-estar e qualidade de vida.</p>
+          <a href="#contato" class="text-[#2A5950] underline">Saiba mais</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Tratamentos -->
+    <section id="tratamentos" class="bg-white py-20 px-4">
+      <div class="max-w-7xl mx-auto text-center">
+        <h3 class="text-3xl font-serif font-semibold mb-10">Principais Tratamentos</h3>
+        <div class="grid md:grid-cols-3 gap-6">
+          <div class="bg-[#F5F0EA] p-6 rounded-lg shadow hover:scale-105 transition">
+            <h4 class="text-xl font-bold mb-2">Emagrecimento</h4>
+            <p>Plano completo com avaliação metabólica, suporte emocional e estratégia nutricional.</p>
+          </div>
+          <div class="bg-[#F5F0EA] p-6 rounded-lg shadow hover:scale-105 transition">
+            <h4 class="text-xl font-bold mb-2">Reposição Hormonal</h4>
+            <p>Indicação e monitoramento de terapia hormonal com foco em segurança e eficiência.</p>
+          </div>
+          <div class="bg-[#F5F0EA] p-6 rounded-lg shadow hover:scale-105 transition">
+            <h4 class="text-xl font-bold mb-2">Lipedema</h4>
+            <p>Tratamento humanizado com abordagem anti-inflamatória, hormonal e nutricional.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contato -->
+    <section id="contato" class="px-4 py-20 bg-[#2A5950] text-white">
+      <div class="max-w-xl mx-auto">
+        <h3 class="text-3xl font-serif font-semibold text-center mb-8">Agende sua consulta</h3>
+        <form class="space-y-6">
+          <input type="text" placeholder="Nome completo" class="w-full p-3 rounded bg-white text-[#2A5950]" required />
+          <input type="email" placeholder="E-mail" class="w-full p-3 rounded bg-white text-[#2A5950]" required />
+          <textarea placeholder="Mensagem" class="w-full p-3 rounded bg-white text-[#2A5950]" rows="4"></textarea>
+          <button type="submit" class="w-full bg-gradient-to-r from-[#D4AF37] to-[#C28827] text-[#2A5950] py-3 rounded-full font-semibold hover:opacity-90 transition">Enviar mensagem</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- WhatsApp Floating Button -->
+  <a href="https://wa.me/SEUNUMERO" target="_blank" class="fixed bottom-6 right-6 z-50 bg-green-500 text-white p-4 rounded-full shadow-lg hover:bg-green-600 transition">
+    <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+      <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 10.5C3 16 8.5 21 14 21c2 0 4-.5 5.5-1.5L21 21l-1.5-3.5C21.5 15 22 13 22 11c0-5.5-5.5-10-11-10S3 5 3 10.5z" />
+    </svg>
+  </a>
+
+  <!-- Footer -->
+  <footer class="bg-[#2A5950] text-white text-center p-6">
+    <p>&copy; 2025 Dra. Marina. Todos os direitos reservados.</p>
+  </footer>
+</body>
+</html>
